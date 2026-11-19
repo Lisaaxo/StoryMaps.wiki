@@ -146,7 +146,8 @@ The application presents interactive maps for fictional media universes. A Media
     STORY ||--|{ EVENT : contains
     MAP_CATEGORY ||--o{ EVENT : classifies
     STORY_LOCATION o|--o{ EVENT : locates
-    STORY_UNIT o|--o{ EVENT : reveals```
+    STORY_UNIT o|--o{ EVENT : reveals
+```
 The ERD (12 tables, including the repeated scope columns) is the diagram of record. In words:
 Media and map
 •	Media: a shared universe. Unique title. Has exactly one Map and one or more Stories.
